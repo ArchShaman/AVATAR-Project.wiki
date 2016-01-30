@@ -1,0 +1,1 @@
+AVATAR treats mexes that are in a certain distance as part of a cluster. Every threat point incurred on one mex causes all connected mexes to gain threat by this amount times a distance multiplier. As the distance increases, the multiplier decreases.
